@@ -1,0 +1,115 @@
+@font-face {
+    font-family: Roboto;
+    src: url(../fonts/static/Roboto_Condensed-Regular.ttf)
+}
+
+style h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: 8rem;
+    background-color: midnightblue;
+    color: white;
+    padding: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-size: 3rem;
+        background-color: crimson;
+    }
+
+    @media screen and (max-width: 360px) {
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-size: 2rem;
+            background-color: aqua;
+        }
+
+        .pays {
+            flex-direction: column;
+        }
+
+        .pays {
+            width: 100%;
+        }
+
+
+    }
+
+    .header-list {
+        list-style: none;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 0;
+        font-size: 25px;
+    }
+
+    .header-list a {
+        text-decoration: none;
+    }
+
+    /* BANNER */
+
+    .banner {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        background-image: url(../img/banner.jpg);
+        background-size: cover;
+        background-position: bottom;
+        color: white;
+
+        height: 400px;
+    }
+
+    .destination {
+        display: flex;
+        justify-content: space-evenly;
+        padding: 40px;
+        background-color: rgb(231, 244, 231);
+
+    }
+
+    .destination p,
+    h2 {
+        padding: 10px;
+
+
+
+    }
+
+    .destination h2 {
+        border-bottom: 2px solid black;
+        vector-effect: top;
+    }
+
+
+
+    .pays img {
+        width: 100%;
+        height: 40%;
+        border-radius: 10% 10% 0 0;
+    }
+
+    .pays {
+        width: 30%;
+        background-color: white;
+        border-radius: 20px;
